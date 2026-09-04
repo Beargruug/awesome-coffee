@@ -60,6 +60,7 @@ This list gathers the best resources, guides, and projects for coffee lovers, ho
 
 - [Home-Barista](https://www.home-barista.com/) - Reviews and guides for espresso machines and grinders.
 - [CoffeeGeek](https://www.coffeegeek.com/) - Community reviews and discussions on coffee equipment.
+- [Water Hardness Calculator](https://www.calculatorcampus.com/calculators/water-hardness-calculator) - Combine calcium and magnesium from a water report into total hardness and convert common hardness units.
 
 
 ## Recipes
