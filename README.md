@@ -58,6 +58,7 @@ This list gathers the best resources, guides, and projects for coffee lovers, ho
 
 ## Machines & Tools
 
+- [Bloom Recipe Scaler](https://www.parthjadhav.com/products/bloom/recipe-scaler) - Adjust a coffee recipe for a different dose and see the target weight after each pour.
 - [Home-Barista](https://www.home-barista.com/) - Reviews and guides for espresso machines and grinders.
 - [CoffeeGeek](https://www.coffeegeek.com/) - Community reviews and discussions on coffee equipment.
 
