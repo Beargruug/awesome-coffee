@@ -79,6 +79,7 @@ This list gathers the best resources, guides, and projects for coffee lovers, ho
 - [CoffeeScript](https://coffeescript.org/) - Okay, not about coffee, but a fun programming language with a coffee theme!
 - [Beanconqueror](https://beanconqueror.com/) - Open source app for tracking beans, brews, and equipment.
 - [Coffee API](https://coffee.alexflipnote.dev/) - Random coffee images API.
+- [21-Day Coffee-to-Matcha Taper Kit](https://github.com/carrabre/coffee-to-matcha-21-day-taper) - Free CC BY 4.0 printable 21-day caffeine step-down tracker PDF, visual checklist, and USDA/MEXT/MAFF caffeine reference CSV for coffee drinkers easing into matcha or lower-caffeine tea.
 
 
 ## Art & Culture
