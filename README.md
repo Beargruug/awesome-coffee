@@ -60,6 +60,7 @@ This list gathers the best resources, guides, and projects for coffee lovers, ho
 
 - [Home-Barista](https://www.home-barista.com/) - Reviews and guides for espresso machines and grinders.
 - [CoffeeGeek](https://www.coffeegeek.com/) - Community reviews and discussions on coffee equipment.
+- [Grinder Wiki](https://grinderwiki.com/) - Open specifications database for 217+ coffee grinders with manufacturer sources, filters, and side-by-side comparison.
 
 
 ## Recipes
